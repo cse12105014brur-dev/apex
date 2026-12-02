@@ -1,0 +1,8 @@
+{
+  "name": "Apex Velocity 3D",
+  "description": "High-graphics 3D Grand Prix supercar circuit racing game built with Three.js, featuring physically-based clearcoat car models, dynamic atmospheres, drift physics, nitro boost, AI rivals, and procedural V10 engine audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
